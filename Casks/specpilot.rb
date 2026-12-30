@@ -1,8 +1,8 @@
 cask "specpilot" do
   arch arm: "arm64"
 
-  version "0.1.1"
-  sha256 "b781bf661c41fbfb1f55be55e6bc02a8155e784a295ad401649c286339ac9bc9"
+  version "0.2.0"
+  sha256 "2fb5974df3cc8564db4fcd37dfa45944a7c5ba5dc13119e032d43d7d5ae3115e"
 
   url "https://github.com/chenxicore/spec-pilot/releases/download/v#{version}/SpecPilot-#{version}-macOS-#{arch}.dmg"
   name "SpecPilot"
